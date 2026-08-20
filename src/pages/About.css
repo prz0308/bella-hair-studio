@@ -1,0 +1,128 @@
+.about-philosophy__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-philosophy__quote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(26px, 3.2vw, 38px);
+  line-height: 1.4;
+  color: var(--color-charcoal);
+}
+
+.about-philosophy__image img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .about-philosophy__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .about-philosophy__image {
+    order: -1;
+  }
+}
+
+.about-values {
+  background: var(--color-bg-soft);
+}
+
+.about-values__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px 32px;
+}
+
+.value-card__index {
+  font-family: var(--font-display);
+  font-size: 17px;
+  color: var(--color-copper);
+  font-weight: 600;
+}
+
+.value-card h3 {
+  font-size: 20px;
+  margin-top: 10px;
+  font-weight: 600;
+  font-family: var(--font-body);
+}
+
+.value-card p {
+  margin-top: 8px;
+  color: var(--color-taupe);
+  font-size: 14.5px;
+}
+
+@media (max-width: 760px) {
+  .about-values__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 500px) {
+  .about-values__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.about-team__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.team-card {
+  text-align: center;
+}
+
+.team-card__photo {
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.team-card__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+
+.team-card:hover .team-card__photo img {
+  transform: scale(1.04);
+}
+
+.team-card h3 {
+  font-size: 24px;
+}
+
+.team-card__role {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-copper);
+  font-weight: 600;
+  margin: 6px 0 12px;
+}
+
+.team-card p {
+  color: var(--color-taupe);
+  font-size: 14px;
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+@media (max-width: 760px) {
+  .about-team__grid {
+    grid-template-columns: 1fr;
+    max-width: 320px;
+    margin: 0 auto;
+    gap: 48px;
+  }
+}

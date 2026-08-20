@@ -1,0 +1,221 @@
+/* ============ HERO ============ */
+.hero {
+  position: relative;
+  height: 100svh;
+  min-height: 560px;
+  overflow: hidden;
+}
+
+.hero__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 60% 30%;
+}
+
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, rgba(43, 41, 39, 0.72) 0%, rgba(43, 41, 39, 0.42) 40%, rgba(43, 41, 39, 0.08) 68%);
+}
+
+.hero__content {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 22px;
+  color: var(--color-bg);
+  max-width: 680px;
+}
+
+.hero__eyebrow {
+  color: var(--color-copper);
+}
+
+.hero__title {
+  font-size: clamp(48px, 7vw, 88px);
+  font-weight: 500;
+}
+
+.hero__text {
+  font-size: 17px;
+  max-width: 420px;
+  color: rgba(247, 243, 238, 0.88);
+}
+
+.hero__actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    height: 92svh;
+  }
+  .hero__img {
+    object-position: 70% 25%;
+  }
+}
+
+/* ============ INTRO ============ */
+.intro__grid {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 72px;
+  align-items: center;
+}
+
+.intro__title {
+  font-size: clamp(30px, 3.6vw, 42px);
+  margin-top: 14px;
+}
+
+.intro__body {
+  margin-top: 20px;
+  margin-bottom: 28px;
+  color: var(--color-taupe);
+  font-size: 16px;
+  max-width: 440px;
+}
+
+.intro__image {
+  position: relative;
+}
+
+.intro__image img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+}
+
+.intro__image::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  bottom: 20px;
+  left: 20px;
+  border: 1px solid var(--color-copper);
+  z-index: -1;
+}
+
+@media (max-width: 900px) {
+  .intro__grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .intro__image {
+    order: -1;
+    max-width: 340px;
+  }
+}
+
+/* ============ SERVICES PREVIEW ============ */
+.services-preview__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--color-line);
+  border: 1px solid var(--color-line);
+}
+
+@media (max-width: 900px) {
+  .services-preview__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .services-preview__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============ BEFORE / AFTER ============ */
+.before-after {
+  background: var(--color-bg-soft);
+}
+
+.before-after__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+@media (max-width: 900px) {
+  .before-after__grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}
+
+/* ============ TESTIMONIALS ============ */
+.testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 1000px) {
+  .testimonials__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .testimonials__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============ INSTAGRAM ============ */
+.instagram__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 32px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.instagram__head h2 {
+  font-size: clamp(28px, 3.4vw, 38px);
+  margin-top: 8px;
+}
+
+.instagram__grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+}
+
+.instagram__item {
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  display: block;
+}
+
+.instagram__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+
+.instagram__item:hover img {
+  transform: scale(1.08);
+}
+
+@media (max-width: 760px) {
+  .instagram__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+  }
+}
+
+

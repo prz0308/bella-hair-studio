@@ -1,0 +1,66 @@
+.booking-section {
+  padding-top: 88px;
+}
+
+.booking-section__grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.booking-section__info {
+  background: var(--color-charcoal);
+  color: var(--color-bg);
+  padding: 44px 38px;
+  position: sticky;
+  top: calc(var(--nav-height) + 24px);
+}
+
+.booking-section__info h2 {
+  font-size: 26px;
+}
+
+.booking-section__info p {
+  margin-top: 12px;
+  color: rgba(247, 243, 238, 0.75);
+  font-size: 14.5px;
+}
+
+.booking-section__phone {
+  display: inline-block;
+  margin-top: 22px;
+  font-family: var(--font-display);
+  font-size: 24px;
+  color: var(--color-copper);
+  border-bottom: 1px solid rgba(197, 164, 138, 0.4);
+  padding-bottom: 4px;
+}
+
+.booking-section__hours {
+  margin-top: 34px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(247, 243, 238, 0.16);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.booking-section__hour-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13.5px;
+}
+
+.booking-section__hour-row span:first-child {
+  color: rgba(247, 243, 238, 0.6);
+}
+
+@media (max-width: 900px) {
+  .booking-section__grid {
+    grid-template-columns: 1fr;
+  }
+  .booking-section__info {
+    position: static;
+  }
+}
